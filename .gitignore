@@ -6,3 +6,6 @@
 credentials
 *.tfvars
 prowler-output/
+
+# Build artefacts
+lambda.zip
