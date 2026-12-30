@@ -38,3 +38,19 @@ The policy report also flagged the Juice Shop deployment created **before** the 
 - Scan both the OS and the application layers. Most risk was in the npm packages.
 - Benchmarks need context: some FAILs are expected on a local dev cluster.
 - Admission policies stop bad configurations before they run, which is cheaper than finding them later.
+
+## Finding: my policy would have blocked a system component
+The policy report showed `kube-proxy` (in `kube-system`) failing the privileged rule. kube-proxy legitimately needs privileged access to manage node networking, so with Enforce on, it would be blocked on its next restart. I added a scoped exclusion for `kube-system`. Lesson: roll out new policies in **Audit** mode first, review the report, then switch to Enforce.
+
+## Screenshots
+**Trivy summary**
+![Trivy](../docs/screenshots/part4-trivy-summary.png)
+
+**kube-bench totals**
+![kube-bench](../docs/screenshots/part4-kube-bench-totals.png)
+
+**Kyverno blocking bad pods**
+![Kyverno blocked](../docs/screenshots/part4-kyverno-blocked.png)
+
+**Policy report for existing workloads**
+![Policy report](../docs/screenshots/part4-policy-report-1.png)

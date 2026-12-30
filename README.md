@@ -1,8 +1,8 @@
-# AWS Cloud Security Lab
+﻿# AWS Cloud Security Lab
 
 A hands-on lab where I build, attack, detect and fix common cloud security problems on AWS and Kubernetes.
 
-**Status:** In progress (started 30 Dec 2026)
+**Status:** Part 4 (Kubernetes) complete. Parts 1-3 (AWS) in progress.
 
 ## What this lab covers
 
@@ -27,4 +27,5 @@ Lab account only. No real data. All paid resources are deleted after each test.
 
 ## Author
 
-Varun Konge · [LinkedIn](https://www.linkedin.com/in/varunk13) · [TryHackMe](https://tryhackme.com/p/Varunmaxx)
+Varun Konge Â· [LinkedIn](https://www.linkedin.com/in/varunk13) Â· [TryHackMe](https://tryhackme.com/p/Varunmaxx)
+
