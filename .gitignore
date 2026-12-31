@@ -9,3 +9,9 @@ prowler-output/
 
 # Build artefacts
 lambda.zip
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log

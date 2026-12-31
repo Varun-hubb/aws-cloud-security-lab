@@ -177,7 +177,7 @@ locals {
 resource "aws_iam_role_policy" "app" {
   name   = "lab-app-policy"
   role   = aws_iam_role.app.id
-  policy = jsonencode(var.secure ? local.least_privilege_policy : local.admin_policy)
+  policy = var.secure ? jsonencode(local.least_privilege_policy) : jsonencode(local.admin_policy)
 }
 
 # ---------------------------------------------------------------------------
