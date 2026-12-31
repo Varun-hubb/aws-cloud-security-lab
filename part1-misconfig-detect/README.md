@@ -38,7 +38,6 @@ Prowler reported the security group only as `ec2_securitygroup_not_used`, not as
 ## Screenshots
 ![Bucket exposed](../docs/screenshots/part1-bucket-exposed.png)
 ![Prowler before](../docs/screenshots/part1-prowler-before.png)
-![Prowler before, part 2](../docs/screenshots/part1-prowler-before-2.png)
 ![Bucket fixed](../docs/screenshots/part1-bucket-fixed.png)
 ![Prowler after](../docs/screenshots/part1-prowler-after.png)
 
