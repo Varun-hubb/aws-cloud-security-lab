@@ -1,0 +1,14 @@
+Target: http://lab-waf-alb-1054522612.ap-south-1.elb.amazonaws.com
+Mode:   rate   (2027-01-01 06:51 UTC)
+
+Sending 150 requests as fast as possible (limit is 100 per 5 minutes per IP)...
+  HTTP 200: 150 requests
+If everything is still 200, wait 60 seconds and run this again: the rate
+rule counts over a window and can take a short time to start blocking.
+Target: http://lab-waf-alb-1054522612.ap-south-1.elb.amazonaws.com
+Mode:   rate   (2027-01-01 06:54 UTC)
+
+Sending 150 requests as fast as possible (limit is 100 per 5 minutes per IP)...
+  HTTP 403: 150 requests
+If everything is still 200, wait 60 seconds and run this again: the rate
+rule counts over a window and can take a short time to start blocking.

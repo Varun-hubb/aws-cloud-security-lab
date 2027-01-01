@@ -1,0 +1,12 @@
+Target: http://lab-waf-alb-1054522612.ap-south-1.elb.amazonaws.com
+Mode:   before   (2027-01-01 06:43 UTC)
+
+Test                               HTTP
+----                               ----
+Normal: home page                  200  
+Normal: product search             200  
+SQLi login bypass                  200  ATTACK WORKED: logged in as admin without a password
+SQLi UNION in search               500  
+XSS in search                      200  
+Path traversal                     400  
+Log4Shell header                   200  

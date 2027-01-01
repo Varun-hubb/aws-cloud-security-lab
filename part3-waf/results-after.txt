@@ -1,0 +1,12 @@
+Target: http://lab-waf-alb-1054522612.ap-south-1.elb.amazonaws.com
+Mode:   after   (2027-01-01 06:49 UTC)
+
+Test                               HTTP
+----                               ----
+Normal: home page                  200  
+Normal: product search             200  
+SQLi login bypass                  403  BLOCKED by WAF
+SQLi UNION in search               403  BLOCKED by WAF
+XSS in search                      403  BLOCKED by WAF
+Path traversal                     400  
+Log4Shell header                   403  BLOCKED by WAF
