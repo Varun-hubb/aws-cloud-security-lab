@@ -1,0 +1,15 @@
+=== Test 1: S3 bucket made public ===
+Created bucket lab-test-public-2924728130 (Block Public Access is ON by default).
+06:00:48 Turned Block Public Access OFF. Waiting for the Lambda...
+06:01:01 FIXED: Block Public Access is back ON after 13 seconds.
+
+=== Test 2: SSH opened to the internet ===
+06:01:05 Opened port 22 to 0.0.0.0/0 on sg-0cdaafb0a8b4d3c86. Waiting for the Lambda...
+06:01:17 FIXED: the open SSH rule was removed after 12 seconds.
+
+Cleaning up test resources...
+{
+    "Return": true,
+    "GroupId": "sg-0cdaafb0a8b4d3c86"
+}
+Done.
